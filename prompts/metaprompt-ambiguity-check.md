@@ -1,0 +1,1 @@
+Before writing the final prompt for Astra, flag any ambiguities or under-specified boundaries in my task description that a hyper-literal model would exploit or misinterpret. List them first under the heading AMBIGUITIES (each with a proposed resolution), then output the final Astra prompt under the heading ASTRA PROMPT, incorporating those resolutions.
