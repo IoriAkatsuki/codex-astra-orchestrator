@@ -47,13 +47,13 @@ flowchart LR
 Install globally for Claude Code, Antigravity, Codex, and other compatible agents using the [`skills`](https://github.com/vercel-labs/skills) CLI:
 
 ```bash
-npx skills add <YOUR_GITHUB_USERNAME>/codex-astra-orchestrator -g
+npx skills add IoriAkatsuki/codex-astra-orchestrator -g
 ```
 
 Or target specific agents:
 
 ```bash
-npx skills add <YOUR_GITHUB_USERNAME>/codex-astra-orchestrator -g -a claude-code -a antigravity
+npx skills add IoriAkatsuki/codex-astra-orchestrator -g -a claude-code -a antigravity
 ```
 
 ### Prerequisites
